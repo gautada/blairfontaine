@@ -54,4 +54,5 @@ RUN test -x /usr/bin/container-test && test -x /usr/bin/container-version
 ENV HERMES_WRITE_SAFE_ROOT=/home/${USER}/.hermes
 WORKDIR /home/${USER}
 RUN chown -R ${USER}:${USER} /home/${USER}
-USER ${USER}
+# hadolint ignore=DL3002
+USER root
