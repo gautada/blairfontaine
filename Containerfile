@@ -18,6 +18,7 @@ LABEL org.opencontainers.image.license="Liscense"
 # ╰――――――――――――――――――╯
 USER root
 RUN apt-get update \
+ && apt-get upgrade --yes \
  && apt-get clean \
  && rm -rf /var/lib/apt/lists/*
 
