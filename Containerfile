@@ -67,4 +67,4 @@ ENV HERMES_WRITE_SAFE_ROOT=/home/${USER}/.hermes
 WORKDIR /home/${USER}
 RUN chown -R ${USER}:${USER} /home/${USER}
 # hadolint ignore=DL3002
-USER root
+USER $USER
